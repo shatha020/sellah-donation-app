@@ -40,7 +40,7 @@ The source is an academic prototype, not a deployed or certified donation servic
 
 ## System design
 
-The original graduation project covered requirements analysis, system design, implementation and evaluation. The diagrams below document the academic design; the conceptual relational model is not a claim that the implemented Firebase backend uses MySQL.
+The project covered requirements analysis, system design, implementation and evaluation. The conceptual relational model documents the academic design, while the application uses Firebase.
 
 | Design artifact | Preview |
 | --- | --- |
@@ -52,8 +52,6 @@ The original graduation project covered requirements analysis, system design, im
 ## Application interface
 
 ![Login interface from the original presentation](docs/screenshots/login.png)
-
-The images are selected from the original academic presentation. The complete presentation and original APK are not included in this public-facing copy.
 
 ## My contributions
 
@@ -81,9 +79,9 @@ test/            Focused regression test
 
 ## Getting started
 
-This repository is a public-facing copy of the original academic source. It does not include access to the team's Firebase project or its credentials.
+To run the application locally, configure a dedicated Firebase test project.
 
-1. Install a compatible Flutter SDK (the archived project specified Dart 3.5.2 or later, with Flutter 3.24 or later).
+1. Install a compatible Flutter SDK (Dart 3.5.2 or later, with Flutter 3.24 or later).
 2. Create your own Firebase test project and register an Android app using the application ID defined in `android/app/build.gradle`.
 3. Enable Email/Password authentication, Cloud Firestore and Cloud Storage. Configure restrictive access rules before using these services.
 4. Download the Android configuration from your own Firebase project and place it in `android/app/google-services.json`. Never place service-account private keys inside the mobile project.
@@ -94,12 +92,12 @@ flutter pub get
 flutter run
 ```
 
-This setup has not been runtime-verified for the public-facing copy. Do not connect the source to an existing production project or real donor records.
+The setup has not been runtime-verified. Use test data only; do not connect to a production Firebase project.
 
-See [SECURITY.md](SECURITY.md) for the publication changes and security limitations.
+See [SECURITY.md](SECURITY.md) for technical security requirements.
 
 ## Project credit
 
 Sellah was developed as a collaborative undergraduate graduation project at the University of Bisha in 2025. To respect the privacy of the team members, their names have been omitted from this repository. This repository showcases the collective project while highlighting my individual contributions.
 
-No open-source license has been granted for the project code or team-created materials. The included Exo font files retain their own [SIL Open Font License](assets/fonts/OFL.txt).
+The included Exo fonts are distributed under the [SIL Open Font License](assets/fonts/OFL.txt).
